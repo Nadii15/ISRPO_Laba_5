@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ISRPO_Laba_5/1.0.0": {
+        "runtime": {
+          "ISRPO_Laba_5.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ISRPO_Laba_5/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
